@@ -9,3 +9,4 @@ RO: Salut! Această pagină GitHub este dedicată exclusiv documentației legate
 EN: Hello! This GitHub page is dedicated exclusively to server documentation. Here, you'll find detailed information about procedures, configurations, and instructions for handling specific server-related tasks, along with useful resources to support efficient usage of our platform in the future.
 
 ### Începători / Beginners
+
